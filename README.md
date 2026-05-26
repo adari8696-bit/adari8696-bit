@@ -15,13 +15,12 @@
 
 ---
 
-
 ## 📂 Featured Projects
 - 🖩 C Calculator *(Coming soon — learning C basics)*  
 - 📊 Student Marks Analyzer *(Planned project using Python)*  
 - 🌐 Portfolio Website *(Will build with HTML, CSS)*  
 - 📚 Library Management System *(Future mini project in Python)*  
-- 🤖 Spam Email Classifier *(Will explore after learning AI/ML)*
+- 🤖 Spam Email Classifier *(Will explore after learning AI/ML)*  
 
 ---
 
@@ -54,15 +53,16 @@
 ---
 
 📫 **Connect with me**:  
-[![Krishna A](https://img.shields.io/badge/-LinkedIn-blue?style=flat&logo=linkedin)](https://linkedin.com/in/https://www.linkedin.com/feed/)  
-[![adari8696@gmail.com](https://img.shields.io/badge/-Email-red?style=flat&logo=gmail)](mailto:adari8696@gmail.com)  
+[![LinkedIn](https://img.shields.io/badge/-LinkedIn-blue?style=flat&logo=linkedin)](https://www.linkedin.com/in/krishna-undefined-09b6253b5)  
+[![Email](https://img.shields.io/badge/-Email-red?style=flat&logo=gmail)](mailto:adari8696@gmail.com)  
 
 ---
 
 ## 🏆 Competitive Coding Profiles
-[![LeetCode](https://img.shields.io/badge/-LeetCode-black?style=flat&logo=leetcode)](https://leetcode.com/AVK_1407)  
-[![HackerRank](https://img.shields.io/badge/-HackerRank-green?style=flat&logo=hackerrank)](https://www.hackerrank.com/Krishna)   
-[![GeeksforGeeks](https://img.shields.io/badge/-GeeksforGeeks-darkgreen?style=flat&logo=geeksforgeeks)](https://auth.geeksforgeeks.org/user/Krishna)  
+- HackerRank *(Starting soon)*  
+- GeeksforGeeks *(Learning DSA basics)*  
+- LeetCode *(Will begin after mastering Python)*  
+- Codeforces *(Future goal for contests)*  
 
 ---
 
